@@ -86,11 +86,11 @@ Custo estimado: US$ 0.000240
 
 ## Modelo escolhido: `gpt-4o-mini`
 
-Escolhi o `gpt-4o-mini` porque:
+Escolhi o gpt-4o-mini porque ele resolve bem o problema sem custo alto.
 
-- **Custo baixo**: US$ 0,00015/1K tokens de entrada e US$ 0,00060/1K de saída — ideal pra processar documentos longos sem custo alto
-- **Qualidade suficiente**: para análise de texto extraído de PDF, o mini performa muito bem sem precisar do modelo completo
-- **Suporte a `response_format: json_object`**: garante que a API sempre retorne JSON válido
+- Para extrair insights de texto de PDF, não precisa do modelo completo
+- O custo é bem menor: US$ 0,00015/1K tokens de entrada e US$ 0,00060/1K de saída
+- O response_format: json_object garante que a resposta sempre vem em JSON válido, sem precisar tratar texto solto
 
 ## Estrutura do projeto
 
