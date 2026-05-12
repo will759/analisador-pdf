@@ -21,9 +21,9 @@ pip install -r requirements.txt
 
 ### 3. Configure sua chave da OpenAI
 
-```bash
-cp .env.example .env
-```
+
+Renomeie o arquivo .env.example para .env ou crie um novo arquivo .env na pasta do projeto.
+
 
 Abra o `.env` e substitua pelo valor real:
 
